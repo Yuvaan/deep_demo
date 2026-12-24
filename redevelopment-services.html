@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Housing society redevelopment consultancy, PMC services, legal outsourcing and PMC coaching.">
+<style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}</style>
+<title>Redevelopment Services | Einz Legal</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Source+Sans+3:wght@400;600;700&display=swap">
+<style>
+/* Layout: split hero with a building elevation, then banded sections; floors encode the 4-step process */
+:root{--bg:#f4f7f6;--surface:#fff;--fg:#10211f;--muted:#4d615e;--line:#cfdbd8;--deep:#0d332f;--on-deep:#eef5f3;--deep-muted:#a9c4bf;--accent:#e0a02f;--on-accent:#1d1502;--link:#0f6b5f;--err:#a62b1f;
+--head:'Bricolage Grotesque','Trebuchet MS',sans-serif;--body:'Source Sans 3','Segoe UI',sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1615;--surface:#122220;--fg:#e6efed;--muted:#9fb5b1;--line:#26403c;--deep:#08403a;--link:#6fd0bf;--err:#ff9c90;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0b1615;--surface:#122220;--fg:#e6efed;--muted:#9fb5b1;--line:#26403c;--deep:#08403a;--link:#6fd0bf;--err:#ff9c90;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--fg);font:17px/1.6 var(--body)}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--surface);z-index:30}
+h1,h2,h3,h4{font-family:var(--head);line-height:1.12;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.1rem,5vw,3.6rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.7rem,3.4vw,2.5rem);letter-spacing:-.015em}
+h3{font-size:1.35rem}h4{font-size:1.08rem}
+p{margin:0}a{color:var(--link)}
+.wrap{max-width:1140px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(56px,8vw,96px)}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--surface);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;min-height:68px}
+.logo{font:700 1.35rem var(--head);color:var(--fg);text-decoration:none;display:flex;align-items:center;gap:10px}
+.logo svg{width:30px;height:30px}
+nav{display:flex;align-items:center;gap:26px}
+nav a{color:var(--fg);text-decoration:none;font-weight:600}
+nav a:not(.btn):hover{color:var(--link);text-decoration:underline;text-underline-offset:6px}
+#menu{display:none}
+.btn{display:inline-block;font:700 1rem var(--body);padding:13px 22px;border-radius:4px;border:2px solid var(--accent);background:var(--accent);color:var(--on-accent);text-decoration:none;cursor:pointer;text-align:center}
+nav a.btn{color:var(--on-accent);padding:8px 16px}
+.btn:hover{filter:brightness(1.07)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.deep{background:var(--deep);color:var(--on-deep)}
+.deep .sub{color:var(--deep-muted)}
+.hero{background-image:linear-gradient(rgba(169,196,191,.09) 1px,transparent 1px),linear-gradient(90deg,rgba(169,196,191,.09) 1px,transparent 1px);background-size:32px 32px}
+.split{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:48px;align-items:center}
+.hero .sub{font-size:1.2rem;margin:22px 0 30px;max-width:56ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.elev{width:100%;max-width:380px;justify-self:center;display:block}
+.elev *{vector-effect:non-scaling-stroke}
+.floor{animation:rise .6s ease backwards}
+@keyframes rise{from{transform:translateY(14px);opacity:.2}}
+.sub{color:var(--muted)}
+.head{max-width:62ch;margin-bottom:36px;display:grid;gap:12px}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.about p+p{margin-top:16px}
+.facts{list-style:none;margin:0;padding:0;border-top:2px solid var(--fg)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));column-gap:24px}
+.facts li{padding:14px 0;border-bottom:1px solid var(--line);display:grid;gap:2px}
+.facts span{color:var(--muted)}
+.alt{background:var(--surface);border-block:1px solid var(--line)}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.tab{font:600 1rem/1.3 var(--body);text-align:left;padding:16px;background:var(--bg);color:var(--fg);border:1px solid var(--line);cursor:pointer;border-radius:4px;display:grid;gap:4px;align-content:start}
+.tab small{color:var(--muted);font-size:.9rem;font-weight:400}
+.tab[aria-selected="true"]{background:var(--deep);color:var(--on-deep);border-color:var(--deep)}
+.tab[aria-selected="true"] small{color:var(--deep-muted)}
+.panel{margin-top:28px;display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:40px}
+.panel>div:first-child{display:grid;gap:14px;align-content:start;justify-items:start}
+.list{list-style:none;margin:0;padding:0}
+.list li{padding:14px 0 14px 28px;border-bottom:1px solid var(--line);position:relative}
+.list li:first-child{padding-top:0}.list li:first-child::before{top:7px}
+.list li::before{content:"";position:absolute;left:0;top:21px;width:11px;height:11px;border:2px solid var(--accent)}
+.list b{display:block}
+.routes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.route{background:var(--surface);border:1px solid var(--line);border-radius:4px;padding:28px;display:grid;gap:14px;grid-template-rows:auto auto 1fr auto;justify-items:start}
+.tag{font-weight:700;color:var(--link);text-transform:uppercase;letter-spacing:.08em;font-size:.85rem}
+.steps{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:stretch}
+.stack{display:flex;flex-direction:column-reverse;gap:6px}
+.step{font:700 1.15rem var(--head);display:flex;gap:16px;align-items:center;text-align:left;padding:20px;background:transparent;color:var(--on-deep);border:1px solid var(--deep-muted);cursor:pointer}
+.step i{font-style:normal;min-width:1.5em;color:var(--accent)}
+.step[aria-pressed="true"]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.step[aria-pressed="true"] i{color:inherit}
+.detail{border-left:1px solid var(--deep-muted);padding-left:32px;display:grid;gap:16px;align-content:center;justify-items:start}
+.contact{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:48px;align-items:start}
+form,.result{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--accent);padding:clamp(20px,4vw,32px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:5px;font-weight:600;min-width:0}
+.full{grid-column:1/-1}
+input,select,textarea{font:400 1rem var(--body);padding:11px 12px;width:100%;background:var(--bg);color:var(--fg);border:1px solid var(--line);border-radius:4px}
+[aria-invalid="true"]{border-color:var(--err)}
+.err{color:var(--err);font-weight:600;font-size:.92rem}
+.result{grid-template-columns:minmax(0,1fr)}
+.result pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);padding:16px;margin:0;font:1rem/1.5 var(--body);user-select:all}
+footer{padding-block:40px;font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+@media (max-width:860px){
+.split,.about,.panel,.steps,.contact,.routes{grid-template-columns:minmax(0,1fr)}
+.tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+.elev{max-width:280px}
+.detail{border-left:0;padding-left:0}
+#menu{display:block;font:700 1rem var(--body);background:transparent;color:var(--fg);border:1px solid var(--line);padding:8px 14px;border-radius:4px}
+nav{display:none;position:absolute;left:0;right:0;top:100%;background:var(--surface);border-bottom:1px solid var(--line);flex-direction:column;align-items:stretch;gap:14px;padding:18px max(16px,env(safe-area-inset-right,0px)) 22px max(16px,env(safe-area-inset-left,0px))}
+nav.open{display:flex}}
+@media (max-width:520px){form{grid-template-columns:minmax(0,1fr)}.tab{padding:12px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.floor{animation:none}}
+</style>
+
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#top"><svg viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="3" fill="#0d332f"/><path d="M8 8h14M8 15h10M8 22h14" stroke="#e0a02f" stroke-width="3"/></svg>Einz Legal</a>
+<button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+<nav id="nav" aria-label="Main"><a href="#about">About</a><a href="#services">Services</a><a href="#pathways">Pathways</a><a href="#process">Process</a><a class="btn" href="#contact" data-interest="seminar">Free consultation</a></nav>
+</div></header>
+
+<main id="top">
+<section class="deep hero"><div class="wrap split">
+<div>
+<h1>Transforming Housing Society Redevelopment with Legal Precision &amp; End-to-End Execution</h1>
+<p class="sub">From your society’s first awareness seminar to final possession, Einz Legal brings legal clarity, member consensus and Project Management Consultancy under one roof.</p>
+<div class="actions"><a class="btn" href="#contact" data-interest="seminar">Book a Free Society Seminar</a><a class="btn ghost" href="#services">Explore Our Services</a></div>
+</div>
+<svg class="elev" id="elev" viewBox="0 0 320 400" role="img" aria-label="Elevation drawing of a redeveloped residential building"></svg>
+</div></section>
+
+<section id="about"><div class="wrap about">
+<div><h2>About Einz Legal</h2></div>
+<div><p>Redevelopment is one of the most significant financial and emotional milestones for any Cooperative Housing Society (CHS). Yet most projects stall due to legal ambiguities, internal member concerns or a lack of structured direction.</p>
+<p>Einz Legal acts as both a legal catalyst and a complete redevelopment execution partner. We guide societies from day one, serve as your appointed PMC, power existing PMCs with specialised legal outsourcing and train the next generation of consultants, so every redevelopment journey is transparent, compliant and conflict-free.</p></div>
+<ul class="facts full"><li><b>For housing societies</b><span>Consensus, documentation and project management</span></li><li><b>For PMC firms</b><span>An outsourced legal and compliance wing</span></li><li><b>For professionals</b><span>Coaching to build a compliant PMC practice</span></li></ul>
+</div></section>
+
+<section id="services" class="alt"><div class="wrap">
+<div class="head"><h2>Our four pillars of expertise</h2><p class="sub">Choose the service that matches where you are today.</p></div>
+<div class="tabs" role="tablist" aria-label="Services">
+<button class="tab" role="tab" id="t0" aria-controls="p0" aria-selected="true">Redevelopment Consultancy<small>For housing societies</small></button>
+<button class="tab" role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1">Legal &amp; Compliance Partner<small>For PMCs</small></button>
+<button class="tab" role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">Turnkey Project Management<small>Direct PMC</small></button>
+<button class="tab" role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">PMC Coaching &amp; Mentorship<small>For professionals</small></button>
+</div>
+<div class="panel" role="tabpanel" id="p0" aria-labelledby="t0"><div><h3>Catalyst &amp; Legal Redevelopment Consultancy</h3><p class="sub">We turn confusion into consensus and lay a solid legal foundation before a single brick is laid.</p><a class="btn" href="#contact" data-interest="seminar">Book a free seminar</a></div>
+<ul class="list"><li><b>Free society seminar and roadmap sessions</b>Complimentary workshops and group meetings to align committee members and residents on the right redevelopment path.</li><li><b>Individual member problem-solving</b>Dedicated consultations on flat-specific documentation, nominee and heirship hurdles, title and ownership bottlenecks, and member concerns.</li><li><b>CHS documentation and statutory readiness</b>Society records, General Body resolutions, Section 79A compliance in Maharashtra, conveyance and deemed conveyance paperwork, and pre-redevelopment legal files.</li><li><b>Flexible execution pathways</b>Appoint a PMC or connect with a vetted builder once members agree. <a href="#pathways">Compare the two routes</a>.</li></ul></div>
+<div class="panel" role="tabpanel" id="p1" aria-labelledby="t1" hidden><div><h3>Outsourced Legal &amp; Compliance Partner</h3><p class="sub">Focus on engineering and project execution while Einz Legal handles the legal heavy lifting.</p><a class="btn" href="#contact" data-interest="b2b">Discuss legal outsourcing</a></div>
+<ul class="list"><li><b>Back-end legal support</b>A dedicated legal and documentation backbone for independent PMC firms.</li><li><b>Drafting and vetting</b>Tender documents and legal clauses, Development Agreements (DA), Powers of Attorney, Permanent Alternate Accommodation Agreements (PAAA) and statutory CHS notices.</li><li><b>Regulatory compliance</b>CHS statutory and RERA documentation managed end to end, so your projects avoid legal roadblocks.</li><li><b>Flexible engagement</b>Available on a retainer or project basis.</li></ul></div>
+<div class="panel" role="tabpanel" id="p2" aria-labelledby="t2" hidden><div><h3>Turnkey Project Management Consultancy</h3><p class="sub">Complete technical, financial and legal stewardship for your society’s redevelopment.</p><a class="btn" href="#contact" data-interest="pmc">Enquire about PMC services</a></div>
+<ul class="list"><li><b>Feasibility and planning</b>Feasibility studies, carpet area and corpus optimisation, and architectural and technical vetting.</li><li><b>Tendering</b>Floating tenders and comparative bid analysis.</li><li><b>Developer selection</b>Transparent evaluation, negotiation, selection and legal documentation.</li><li><b>Monitoring to possession</b>Quality, timeline and legal milestones tracked until final possession and the Occupation Certificate (OC).</li></ul></div>
+<div class="panel" role="tabpanel" id="p3" aria-labelledby="t3" hidden><div><h3>PMC Coaching &amp; Mentorship Program</h3><p class="sub">Learn the practical blueprint of running a successful redevelopment consultancy.</p><a class="btn" href="#contact" data-interest="coaching">Ask about coaching</a></div>
+<ul class="list"><li><b>Who it is for</b>Architects, civil engineers, advocates, consultants and real estate entrepreneurs.</li><li><b>Setting up your practice</b>How to establish, structure and run a compliant, profitable PMC practice.</li><li><b>Real-world modules</b>CHS governance laws, tender drafting and structuring, society meetings and member consensus, legal risk mitigation and builder negotiations.</li><li><b>Full lifecycle</b>Project execution from the first meeting to completion.</li></ul></div>
+</div></section>
+
+<section id="pathways"><div class="wrap">
+<div class="head"><h2>Two routes once your society agrees</h2><p class="sub">Both keep your members’ interests protected. The difference is who leads the project.</p></div>
+<div class="routes">
+<article class="route"><span class="tag">Route A · PMC-led</span><h3>Independent PMC selection or direct appointment</h3><ul class="list"><li>We help your society evaluate and appoint a credible PMC.</li><li>With your society’s formal consent, Einz Legal can act as your official PMC.</li><li>Covers developer tendering, legal vetting of the Development Agreement and oversight up to completion and OC.</li></ul><a class="btn" href="#contact" data-interest="pmc">Talk about Route A</a></article>
+<article class="route"><span class="tag">Route B · Direct builder</span><h3>Vetted builder connection</h3><ul class="list"><li>We connect your society with verified, financially sound builders and developers.</li><li>We facilitate direct negotiations and a transparent handover.</li><li>The PMC function is aligned and monitored under a safeguarded contractual framework.</li></ul><a class="btn" href="#contact" data-interest="builder">Talk about Route B</a></article>
+</div></div></section>
+
+<section id="process" class="deep"><div class="wrap">
+<div class="head"><h2>How we work with your society</h2><p class="sub">Four steps, built from the ground floor up. Select a floor to see what happens there.</p></div>
+<div class="steps">
+<div class="stack">
+<button class="step" type="button" aria-pressed="true"><i>1</i>Educate &amp; Align</button>
+<button class="step" type="button" aria-pressed="false"><i>2</i>Audit &amp; Resolve</button>
+<button class="step" type="button" aria-pressed="false"><i>3</i>Choose Your Path</button>
+<button class="step" type="button" aria-pressed="false"><i>4</i>Tender to Possession</button>
+</div>
+<div class="detail" aria-live="polite"><h3 id="stitle">Educate &amp; Align</h3><p id="stext">We host a free, zero-obligation seminar for your society members to map out your redevelopment options.</p><button class="btn" type="button" id="next">Next step</button></div>
+</div></div></section>
+
+<section id="contact"><div class="wrap contact">
+<div class="head"><h2>Ready to start your redevelopment journey or scale your PMC practice?</h2><p class="sub">Schedule a complimentary introductory seminar for your Cooperative Housing Society, or connect with our team for B2B legal outsourcing and PMC coaching.</p><p class="sub" id="direct" hidden></p></div>
+<div>
+<form id="form" novalidate>
+<label>Your name<input id="name" autocomplete="name" required><span class="err" hidden>Enter your name.</span></label>
+<label>Mobile number<input id="phone" type="tel" autocomplete="tel" required><span class="err" hidden>Enter a phone number with at least 10 digits.</span></label>
+<label>Email (optional)<input id="email" type="email" autocomplete="email"><span class="err" hidden>Check the email address.</span></label>
+<label>Society or firm name<input id="org" autocomplete="organization"></label>
+<label class="full">I am interested in<select id="interest"><option value="seminar">Free society seminar</option><option value="pmc">PMC services for our society</option><option value="builder">Vetted builder connection</option><option value="b2b">Legal outsourcing for our PMC firm</option><option value="coaching">PMC coaching and mentorship</option></select></label>
+<label class="full">Tell us about your requirement (optional)<textarea id="msg" rows="4" placeholder="Locality, number of flats, current stage"></textarea></label>
+<button class="btn full" type="submit" id="send">Schedule Your Free Consultation Today</button>
+</form>
+<div class="result" id="result" hidden tabindex="-1"><h3>Your enquiry is ready to send</h3><p id="how"></p><pre id="out"></pre><div class="actions"><button class="btn" type="button" id="copy">Copy enquiry</button><a class="btn ghost" id="wa" target="_blank" rel="noopener" hidden>Open in WhatsApp</a><a class="btn ghost" id="mail" hidden>Open in email</a><button class="btn ghost" type="button" id="edit">Edit details</button></div></div>
+</div></div></section>
+</main>
+
+<footer class="deep"><div class="wrap"><div><b>Einz Legal</b><p class="sub">Legal clarity, member consensus and project management for housing society redevelopment.</p></div><p class="sub">Information on this site is general and is not legal advice.<br>© 2026 Einz Legal</p></div></footer>
+
+<script>
+/* ADD YOUR CONTACT DETAILS HERE
+   formEndpoint: URL from a form service, so enquiries arrive automatically (needs your own hosting)
+   whatsapp: country code + number, digits only, e.g. 91XXXXXXXXXX */
+const CONTACT={email:"",whatsapp:"",formEndpoint:""};
+const $=id=>document.getElementById(id);
+
+const nav=$('nav'),menu=$('menu');
+const setMenu=o=>{nav.classList.toggle('open',o);menu.setAttribute('aria-expanded',o)};
+menu.onclick=()=>setMenu(!nav.classList.contains('open'));
+nav.addEventListener('click',e=>{if(e.target.closest('a'))setMenu(false)});
+document.querySelectorAll('[data-interest]').forEach(a=>a.addEventListener('click',()=>{$('interest').value=a.dataset.interest;$('result').hidden=true;$('form').hidden=false}));
+
+/* building elevation */
+let s='';const L='stroke="#a9c4bf" stroke-width="1.2" fill="none"';
+for(let f=0;f<10;f++){const y=340-f*30;s+=`<g class="floor" style="animation-delay:${f*.09}s"><rect x="80" y="${y}" width="160" height="30" fill="#0d332f" stroke="#a9c4bf"/>`;
+for(let w=0;w<4;w++){const x=92+w*37,lit=(f*3+w*5)%7<2;s+=`<rect x="${x}" y="${y+7}" width="25" height="16" stroke="#a9c4bf" fill="${lit?'#e0a02f':'none'}"/>`}
+s+=`<path d="M72 ${y+30}H248" ${L}/></g>`}
+s+=`<path d="M100 70V48H220V70M140 48V26H180V48M10 370H310" ${L}/><path d="M276 70V370M270 70H282M270 370H282" ${L}/><text x="292" y="220" fill="#a9c4bf" font-size="12" text-anchor="middle" transform="rotate(-90 292 220)">SEMINAR TO POSSESSION</text><path d="M30 370V310H80M30 340H80M42 320h12v10H42zM42 350h12v10H42z" stroke="#a9c4bf" stroke-dasharray="4 3" fill="none"/>`;
+$('elev').innerHTML=s;
+
+/* service tabs */
+const tabs=[...document.querySelectorAll('.tab')];
+function pick(i){tabs.forEach((t,n)=>{t.setAttribute('aria-selected',n===i);t.tabIndex=n===i?0:-1;$('p'+n).hidden=n!==i})}
+tabs.forEach((t,i)=>{t.onclick=()=>pick(i);t.onkeydown=e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){const n=(i+d+4)%4;pick(n);tabs[n].focus();e.preventDefault()}}});
+
+/* process */
+const info=["We host a free, zero-obligation seminar for your society members to map out your redevelopment options.","We clear individual member queries and organise all CHS statutory and title documents.","Decide whether to appoint an external PMC, retain Einz Legal as your full-service PMC, or engage directly with a vetted developer under our legal oversight.","We execute agreements, onboard the right developer and monitor construction until every member receives their new home keys."];
+const steps=[...document.querySelectorAll('.step')];let cur=0;
+function go(i){cur=i;steps.forEach((b,n)=>b.setAttribute('aria-pressed',n===i));$('stitle').textContent=steps[i].lastChild.textContent;$('stext').textContent=info[i];$('next').textContent=i===3?'Start again':'Next step'}
+steps.forEach((b,i)=>b.onclick=()=>go(i));$('next').onclick=()=>go((cur+1)%4);
+
+/* enquiry */
+const parts=[];if(CONTACT.email)parts.push('Email: '+CONTACT.email);if(CONTACT.whatsapp)parts.push('WhatsApp: +'+CONTACT.whatsapp);
+if(parts.length){$('direct').textContent=parts.join(' · ');$('direct').hidden=false}
+const val=id=>$(id).value.trim();
+function check(id,ok){$(id).setAttribute('aria-invalid',!ok);$(id).nextElementSibling.hidden=ok;return ok}
+$('form').addEventListener('submit',async e=>{e.preventDefault();
+const ok=[check('name',!!val('name')),check('phone',val('phone').replace(/\D/g,'').length>=10),check('email',!val('email')||$('email').validity.valid)];
+if(ok.includes(false)){$('form').querySelector('[aria-invalid="true"]').focus();return}
+const text=['Enquiry for Einz Legal','Interest: '+$('interest').selectedOptions[0].text,'Name: '+val('name'),'Mobile: '+val('phone'),val('email')&&'Email: '+val('email'),val('org')&&'Society / firm: '+val('org'),val('msg')&&'Requirement: '+val('msg')].filter(Boolean).join('\n');
+let sent=false;
+if(CONTACT.formEndpoint){$('send').disabled=true;try{const r=await fetch(CONTACT.formEndpoint,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({enquiry:text})});sent=r.ok}catch(_){}$('send').disabled=false}
+$('out').textContent=text;$('result').querySelector('h3').textContent=sent?'Enquiry sent':'Your enquiry is ready to send';
+$('how').textContent=sent?'Thank you. Our team will contact you.':'It has not been sent yet. Copy it and share it with the Einz Legal team'+(parts.length?' using the options below.':'.');
+if(!sent&&CONTACT.whatsapp){$('wa').href='https://wa.me/'+CONTACT.whatsapp+'?text='+encodeURIComponent(text);$('wa').hidden=false}
+if(!sent&&CONTACT.email){$('mail').href='mailto:'+CONTACT.email+'?subject=Consultation%20enquiry&body='+encodeURIComponent(text);$('mail').hidden=false}
+$('form').hidden=true;$('result').hidden=false;$('copy').textContent='Copy enquiry';$('result').focus()});
+$('edit').onclick=()=>{$('result').hidden=true;$('form').hidden=false};
+$('copy').onclick=()=>navigator.clipboard.writeText($('out').textContent).then(()=>$('copy').textContent='Copied').catch(()=>{getSelection().selectAllChildren($('out'));$('copy').textContent='Text selected, copy it now'});
+</script>
+</body>
+</html>

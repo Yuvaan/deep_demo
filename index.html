@@ -3,19 +3,87 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hello World</title>
-  <style>
-    html, body { height: 100%; margin: 0; }
-    body {
-      display: grid;
-      place-items: center;
-      background: #fff;
-      color: #000;
-      font-family: Arial, sans-serif;
-    }
-  </style>
+  <meta name="description" content="Einz Legal: Law Firm Consultancy and Redevelopment PMC.">
+  <title>Einz Legal | Legal Consultancy & Redevelopment PMC</title>
+  <link rel="stylesheet" href="site.css">
 </head>
 <body>
-  <p>Hello World</p>
+  <header class="topbar">
+    <nav class="shell nav" aria-label="Main navigation">
+      <a class="brand" href="index.html"><span class="brand-mark">E</span>Einz Legal</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <div class="nav-links" id="site-nav">
+        <a aria-current="page" href="index.html">Home</a>
+        <a href="law-firm-consultancy.html">Law Firm Consultancy</a>
+        <a href="redevelopment-pmc.html">Redevelopment PMC</a>
+        <a href="#approach">Our Approach</a>
+        <a href="#knowledge">Knowledge Centre</a>
+        <a href="#about">About Us</a>
+        <a href="redevelopment-services.html#contact">Contact</a>
+        <a class="button" href="#portal">Login</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="shell hero-grid">
+        <div>
+          <div class="eyebrow">Einz Legal</div>
+          <h1>Clarity for the legal and redevelopment journeys that matter.</h1>
+          <p class="lead">Einz Legal brings together Law Firm Consultancy and Redevelopment PMC — two focused divisions designed around the people they serve.</p>
+          <div class="hero-actions">
+            <a class="button" href="law-firm-consultancy.html">Explore Law Firm Consultancy</a>
+            <a class="button button-outline" href="redevelopment-pmc.html">Explore Redevelopment PMC</a>
+          </div>
+        </div>
+        <div class="hero-art" role="img" aria-label="Abstract legal scales illustration"><div class="scales"><span class="pan one"></span><span class="pan two"></span></div></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="shell">
+        <div class="section-head"><div class="eyebrow">Two focused divisions</div><h2>Choose the path that matches your present need.</h2><p class="section-intro">The site is structured around clear entry points, helping every visitor reach the most relevant information without navigating through unrelated services.</p></div>
+        <div class="division-grid">
+          <a class="division law" href="law-firm-consultancy.html"><span class="tag">Division 01</span><h3>Law Firm Consultancy</h3><p>For law aspirants, advocates and existing law firms seeking a dedicated professional pathway.</p><span class="arrow">Explore the division →</span></a>
+          <a class="division pmc" href="redevelopment-pmc.html"><span class="tag">Division 02</span><h3>Redevelopment PMC</h3><p>For societies, developers and professionals navigating redevelopment with legal clarity and structured direction.</p><span class="arrow">Explore the division →</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section audiences">
+      <div class="shell">
+        <div class="section-head"><div class="eyebrow">Who we serve</div><h2>Eight entry points. One clear experience.</h2></div>
+        <div class="audience-grid">
+          <article class="audience"><span>Law Firm Consultancy</span><h3>Law Aspirant</h3></article>
+          <article class="audience"><span>Law Firm Consultancy</span><h3>Advocate</h3></article>
+          <article class="audience"><span>Law Firm Consultancy</span><h3>Law Firm</h3></article>
+          <article class="audience"><span>Redevelopment PMC</span><h3>Society Admin</h3></article>
+          <article class="audience"><span>Redevelopment PMC</span><h3>Society Member</h3></article>
+          <article class="audience"><span>Redevelopment PMC</span><h3>Developer</h3></article>
+          <article class="audience"><span>Redevelopment PMC</span><h3>Professional</h3></article>
+          <article class="audience"><span>Einz Legal</span><h3>Einz Legal Team</h3></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section approach" id="approach">
+      <div class="shell">
+        <div class="section-head"><div class="eyebrow">Our approach</div><h2>Direct, structured and centred on the right next step.</h2></div>
+        <div class="steps">
+          <article><div class="step-no">01</div><h3>Identify your path</h3><p>Start with the division and audience route that reflects your current situation.</p></article>
+          <article><div class="step-no">02</div><h3>Understand the journey</h3><p>Review the relevant information before moving into a consultation or enquiry.</p></article>
+          <article><div class="step-no">03</div><h3>Connect with Einz Legal</h3><p>Use the consultation enquiry route to share your requirement with the team.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="knowledge"><div class="shell statement"><div><div class="eyebrow">Knowledge Centre</div><h2>Knowledge built for informed decisions.</h2></div><p>A dedicated Knowledge Centre gives visitors a clear home for legal and redevelopment resources, organised around the decisions they need to make.</p></div></section>
+    <section class="section" id="about"><div class="shell statement"><div><div class="eyebrow">About Einz Legal</div><h2>Two divisions, one commitment to clarity.</h2></div><p>Einz Legal makes it easier for visitors to understand where they fit, what information is relevant and how to take the next step with confidence.</p></div></section>
+    <section class="section cta" id="portal"><div class="shell cta-inner"><div><div class="eyebrow">Client portal</div><h2>Explore the right pathway or begin an enquiry.</h2></div><a class="button" href="redevelopment-services.html#contact">Contact Einz Legal</a></div></section>
+  </main>
+
+  <footer class="footer"><div class="shell footer-row"><div><strong>Einz Legal</strong><small>Law Firm Consultancy · Redevelopment PMC</small></div><small>Information on this site is general and is not legal advice.</small></div></footer>
+  <script src="site.js"></script>
 </body>
 </html>
